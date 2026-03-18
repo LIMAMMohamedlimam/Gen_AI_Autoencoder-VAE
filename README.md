@@ -2,6 +2,12 @@
 
 This repository contains a collection of Generative AI projects focused on Autoencoders and Variational Autoencoders (VAE) applied to image reconstruction and generation tasks.
 
+Team members:
+
+- Mohamed Limam LIMAM [Github](https://github.com/MohamedLimamLIMAM)
+- Thibault GARCIA-MEGEVAND [Github](https://github.com/ThibaultGarciaM)
+
+
 # 📌 Projects Overview
 
 ## 🧥 Autoencoder on Fashion MNIST
@@ -33,55 +39,55 @@ This repository contains a collection of Generative AI projects focused on Autoe
 
 - Sampling from latent distribution
 
-Ensuring differentiability for backpropagation
+- Ensuring differentiability for backpropagation
 
 #### 2.3 Decoder
 
-Reconstruction of images from latent space
+- Reconstruction of images from latent space
 
-Upsampling and generation pipeline
+- Upsampling and generation pipeline
 
 ### 3. VAE Loss Function
 
-Reconstruction loss (e.g., MSE / BCE)
+- Reconstruction loss (e.g., MSE / BCE)
 
-KL Divergence regularization
+- KL Divergence regularization
 
-Trade-off between reconstruction quality and latent space structure
+- Trade-off between reconstruction quality and latent space structure
 
 ### 4. Training Loop
 
-Forward pass (encode → sample → decode)
+- Forward pass (encode → sample → decode)
 
-Loss computation
+- Loss computation
 
-Backpropagation and optimization
+- Backpropagation and optimization
 
 ### 5. Image Generation
 
-Sampling random latent vectors
+- Sampling random latent vectors
 
-Generating new synthetic images
+- Generating new synthetic images
 
 ### 6. Latent Space Manipulation
 #### 6.1 Extracting an Attribute Vector
 
-Identifying semantic directions in latent space
+- Identifying semantic directions in latent space
 
 #### 6.2 Using the Attribute Vector
 
-➕ Attribute Editing
+- Attribute Editing
 Modify features (e.g., smile, glasses) by adding vectors
 
-🔀 Latent Interpolation
+- Latent Interpolation
 Smooth transitions between two images
 
 ## ✨ Highlights
 
-Clean implementation of Autoencoder and VAE
+- Clean implementation of Autoencoder and VAE
 
-Experiments on both simple and complex datasets
+- Experiments on both simple and complex datasets
 
-Latent space interpretability and manipulation
+- Latent space interpretability and manipulation
 
-Practical insights into generative modeling
+- Practical insights into generative modeling
